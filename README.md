@@ -3,7 +3,7 @@
 **Founder @ PadhLeBhai | Final-Year B.Tech CSE | Full-Stack Developer**
 
 ### 🔗 Connect With Me
-- 💼 LinkedIn: https://www.linkedin.com/in/divyanshipriya8
+- 💼 LinkedIn: https://www.linkedin.com/in/divyanshi-priya
 - 🌐 Portfolio: https://divyanshipriya8.github.io/protfolio/
 - 💻 GitHub: https://github.com/divyanshipriya8
 
